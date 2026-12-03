@@ -33,6 +33,6 @@
 ### 📊 GitHub stats
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=EsraaIsmaiel1&show_icons=true&hide_border=true" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EsraaIsmaiel1&layout=compact&hide_border=true" alt="Top languages"/>
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EsraaIsmaiel1&theme=github_dark" alt="GitHub stats"/>
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EsraaIsmaiel1&theme=github_dark" alt="Top languages"/>
 </p>
